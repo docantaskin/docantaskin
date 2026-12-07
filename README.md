@@ -1,4 +1,4 @@
-# Merhaba, ben docantaskin 👋
+# Merhaba, ben Muhammed Döcan Taşkın 👋
 
 Python ile **yapay zekâ destekli uygulamalar** ve **görüntü işleme** üzerine çalışan bir yazılım geliştiricisiyim. Türkçe metin analizi, gerçek zamanlı nesne tespiti ve web API'leri ilgi alanlarım.
 
@@ -21,8 +21,3 @@ Python ile **yapay zekâ destekli uygulamalar** ve **görüntü işleme** üzeri
 
 GitHub üzerinden issue açabilir veya profilimdeki bağlantılardan bana ulaşabilirsiniz.
 
-<!--
-Düzenleme notları (yayımlamadan önce bu bloğu silebilirsiniz):
-- Gerçek adınızı, okul/iş bilginizi ve LinkedIn bağlantınızı eklemek isterseniz "İletişim" bölümüne yazın.
-- Yeni proje eklediğinizde "Öne çıkan projeler" listesini güncelleyin (en fazla 3-4 proje).
--->
